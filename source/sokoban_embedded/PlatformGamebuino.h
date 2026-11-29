@@ -39,10 +39,11 @@
 #define FORCESKIN 0
 #endif
 
-//Not every level pack fits in the flash next to the game: the three biggest are left out, see
-//LEVELPACKS in Defines.h. A build can still set it itself
+//Not every level pack fits in the flash next to the game: the three biggest are left out, 696 and
+//Erim Sever Collection with every part they are split into, see LEVELPACKS in Defines.h. A build
+//can still set it itself
 #ifndef LEVELPACKS
-#define LEVELPACKS (LP_ALL & ~(LP_696 | LP_GRIGoRusha_Remodel_Club | LP_Erim_Sever_Collection))
+#define LEVELPACKS (LP_ALL & ~(LP_696_1 | LP_696_2 | LP_696_3 | LP_696_4 | LP_696_5 | LP_GRIGoRusha_Remodel_Club | LP_Erim_Sever_Collection_1 | LP_Erim_Sever_Collection_2))
 #endif
 
 //What the game draws with, shared by the display and the screen buffer: rectangles and the
