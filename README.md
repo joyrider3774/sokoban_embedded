@@ -12,9 +12,9 @@ The game also has an undo system for the last 25 moves.
 ## Screenshots
 The browser build, at twice the game's own 128x128:
 
-| Title screen | In game |
-| --- | --- |
-| ![Sokoban title screen](metadata/screenshots/title.png) | ![Sokoban in game](metadata/screenshots/ingame.png) |
+| Title screen | In game | Box art |
+| --- | --- | --- |
+| ![Sokoban title screen](metadata/screenshots/title.png) | ![Sokoban in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Sokoban box art" width="256"> |
 
 ## Game Features:
 - 19 level packs with about 2000 levels
