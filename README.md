@@ -126,7 +126,7 @@ Every [release](https://github.com/joyrider3774/sokoban_embedded/releases) has a
 
 The Tufty 2350 has no speaker, the game is silent there. Holding RESET until the rear LEDs are dark puts it to sleep, a front button wakes it up again, with UP and DOWN held as well it goes into shipping mode instead.
 
-The Thumby Color's display is 128x128, the game's own size, so it is shown 1:1 over the whole screen. That build has not been tried on the device itself yet.
+The Thumby Color's display is 128x128, the game's own size, so it is shown 1:1 over the whole screen. Both revisions of the device work: the game reads the display's ID at start and sets up the GC9107 of the first units or the ST7735S of later ones. That build has not been tried on the device itself yet.
 
 On the Kode Dot the game is scaled three times to 384x384 in the middle of its 410x502 screen, by the ESP32-P4's pixel accelerator, with the L and R pads in the bar under it. The progress is saved in kodeOS's own flash storage, in flash/Sokoban_embedded/save.bin, so it is kept without a microSD card. That build has been tried in the kode-emu emulator, not on the device itself yet.
 
